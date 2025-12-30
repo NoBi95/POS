@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="600" prefHeight="550"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pos.controller.SupplierManagementController"
+            styleClass="root">
+    
+    <stylesheets>
+        <URL value="@/pos/css/suppliermanagement.css"/>
+    </stylesheets>
+
+    <VBox spacing="16" layoutX="20" layoutY="20" AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.bottomAnchor="20.0">
+
+        <Label text="Manage Suppliers" styleClass="title-label" />
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Filter:" style="-fx-font-weight: 600; -fx-text-fill: #2C3E50;"/>
+            <ComboBox fx:id="filterComboBox" prefWidth="150" prefHeight="36" promptText="Active" styleClass="filter-combo"/>
+        </HBox>
+
+        <TableView fx:id="tableView" prefHeight="250" minHeight="200" maxHeight="350" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60" minWidth="50" maxWidth="80"/>
+                <TableColumn fx:id="colName" text="Name" prefWidth="180" minWidth="120"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="220" minWidth="150"/>
+                <TableColumn fx:id="colPhone" text="Phone" prefWidth="140" minWidth="100"/>
+            </columns>
+        </TableView>
+
+        <VBox spacing="10">
+            <TextField fx:id="txtName" promptText="Name"/>
+            <TextField fx:id="txtEmail" promptText="Email"/>
+            <TextField fx:id="txtPhone" promptText="Phone"/>
+            <TextField fx:id="txtAddress" promptText="Address"/>
+        </VBox>
+
+        <HBox spacing="12" alignment="CENTER">
+            <Button fx:id="btnAdd" text="Add" onAction="#addSupplier" prefWidth="110"/>
+            <Button fx:id="btnUpdate" text="Update" onAction="#updateSupplier" styleClass="update" prefWidth="110"/>
+            <Button fx:id="btnDeactivate" text="Deactivate" onAction="#deactivateSupplier" styleClass="delete" prefWidth="110"/>
+        </HBox>
+
+    </VBox>
+</AnchorPane>

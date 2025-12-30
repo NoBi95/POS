@@ -1,0 +1,204 @@
+/* Category Management CSS - Blue Modern Palette */
+
+/* Root Container */
+.root {
+    -fx-background-color: #F4F8FF;
+}
+
+/* Title Label */
+.title-label {
+    -fx-text-fill: #1F3A5F;
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 0 0 8 0;
+}
+
+/* Text Field Styles */
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #A9C4EB;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-text-fill: #1F3A5F;
+    -fx-prompt-text-fill: #6C87A1;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-pref-height: 38px;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.10), 4, 0, 0, 1);
+}
+
+.text-field:focused {
+    -fx-border-color: #3478F6;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.30), 6, 0, 0, 2);
+}
+
+.text-field:hover {
+    -fx-border-color: #6FA3F7;
+}
+
+/* Filter Combo Box */
+.filter-combo {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #A9C4EB;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-text-fill: #1F3A5F;
+    -fx-padding: 0px 14px;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.10), 4, 0, 0, 1);
+}
+
+.filter-combo:hover {
+    -fx-border-color: #6FA3F7;
+}
+
+.filter-combo:focused {
+    -fx-border-color: #3478F6;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.30), 6, 0, 0, 2);
+}
+
+.filter-combo .list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1F3A5F;
+    -fx-padding: 8px 14px;
+}
+
+.filter-combo .list-cell:hover {
+    -fx-background-color: #EAF2FF;
+}
+
+.filter-combo .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #A9C4EB;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #3478F6;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.35), 8, 0, 0, 3);
+    -fx-min-width: 100px;
+}
+
+.button:hover {
+    -fx-background-color: #2F6FE0;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.45), 10, 0, 0, 4);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button:pressed {
+    -fx-background-color: #255AC2;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.30), 6, 0, 0, 2);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Update Button */
+.button.update {
+    -fx-background-color: #5DA9FF;
+    -fx-effect: dropshadow(gaussian, rgba(93, 169, 255, 0.35), 8, 0, 0, 3);
+}
+
+.button.update:hover {
+    -fx-background-color: #4A98F0;
+}
+
+.button.update:pressed {
+    -fx-background-color: #3B83D8;
+}
+
+/* Delete Button */
+.button.delete {
+    -fx-background-color: #EF5350;
+    -fx-effect: dropshadow(gaussian, rgba(239, 83, 80, 0.35), 8, 0, 0, 3);
+}
+
+.button.delete:hover {
+    -fx-background-color: #E53935;
+}
+
+.button.delete:pressed {
+    -fx-background-color: #C62828;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #A9C4EB;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(52, 120, 246, 0.12), 6, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #3478F6, #2F6FE0);
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-font-size: 12px;
+    -fx-padding: 10px;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #1F3A5F;
+    -fx-font-size: 12px;
+    -fx-padding: 8px;
+}
+
+/* Row Styling */
+.table-row-cell:even {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F4F8FF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #EAF2FF;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #EDF4FF;
+}
+
+/* Scroll Bar */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #E1EAF7;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #A9C4EB;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #3478F6;
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="750" prefHeight="420"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pos.controller.VariantManagementController"
+            styleClass="root">
+    
+        <stylesheets>
+            <URL value="@/pos/css/variantmanagement.css"/>
+        </stylesheets>
+    <VBox spacing="15" layoutX="15" layoutY="15" AnchorPane.topAnchor="15.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="15.0" AnchorPane.bottomAnchor="15.0">
+        <Label fx:id="lblTitle" text="Manage Variants" styleClass="title-label"/>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Filter:" style="-fx-font-weight: 600; -fx-text-fill: #2C3E50;"/>
+            <ComboBox fx:id="filterComboBox" prefWidth="150" prefHeight="36" promptText="Active" styleClass="filter-combo"/>
+        </HBox>
+
+        <TableView fx:id="tableView" prefHeight="220" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colName" text="Name" prefWidth="160"/>
+                <TableColumn fx:id="colSku" text="SKU" prefWidth="110"/>
+                <TableColumn fx:id="colBarcode" text="Barcode" prefWidth="110"/>
+                <TableColumn fx:id="colPrice" text="Price" prefWidth="80"/>
+                <TableColumn fx:id="colStock" text="Stock" prefWidth="70"/>
+                <TableColumn fx:id="colActive" text="Active" prefWidth="70"/>
+            </columns>
+        </TableView>
+
+        <HBox spacing="10">
+            <TextField fx:id="txtName" promptText="Variant name (e.g. 250ml)" prefWidth="160"/>
+            <TextField fx:id="txtSku" promptText="SKU" prefWidth="110"/>
+            <TextField fx:id="txtBarcode" promptText="Barcode" prefWidth="110"/>
+            <TextField fx:id="txtPrice" promptText="Price" prefWidth="80"/>
+            <TextField fx:id="txtCost" promptText="Cost" prefWidth="80"/>
+            <TextField fx:id="txtStock" promptText="Stock" prefWidth="70"/>
+            <CheckBox fx:id="chkActive" text="Active" selected="true"/>
+        </HBox>
+
+        <HBox spacing="10">
+            <Button fx:id="btnAdd" text="Add" onAction="#addVariant"/>
+            <Button fx:id="btnUpdate" text="Update" onAction="#updateVariant" styleClass="update"/>
+            <Button fx:id="btnDeactivate" text="Deactivate" onAction="#deactivateVariant" styleClass="delete"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

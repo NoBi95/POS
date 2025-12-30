@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="450" prefHeight="450"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pos.controller.CategoryManagementController"
+            styleClass="root">
+    
+    <stylesheets>
+        <URL value="@/pos/css/categorymanagement.css"/>
+    </stylesheets>
+
+    <VBox spacing="16" layoutX="20" layoutY="20" AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.bottomAnchor="20.0">
+
+        <Label text="Manage Categories" styleClass="title-label" />
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Filter:" style="-fx-font-weight: 600; -fx-text-fill: #2C3E50;"/>
+            <ComboBox fx:id="filterComboBox" prefWidth="160" prefHeight="36" promptText="All Categories" styleClass="filter-combo"/>
+        </HBox>
+
+        <TableView fx:id="tableView" prefHeight="200" minHeight="150" maxHeight="300" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60" minWidth="50"/>
+                <TableColumn fx:id="colName" text="Category Name" prefWidth="280" minWidth="200"/>
+            </columns>
+        </TableView>
+
+        <TextField fx:id="txtName" promptText="Category Name"/>
+
+        <HBox spacing="12" alignment="CENTER">
+            <Button fx:id="btnAdd" text="Add" onAction="#addCategory" prefWidth="110"/>
+            <Button fx:id="btnUpdate" text="Update" onAction="#updateCategory" styleClass="update" prefWidth="110"/>
+            <Button fx:id="btnDeactivate" text="Deactivate" onAction="#deactivateCategory" styleClass="delete" prefWidth="110"/>
+        </HBox>
+
+    </VBox>
+</AnchorPane>

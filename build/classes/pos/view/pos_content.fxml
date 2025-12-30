@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pos.controller.PosContentController"
+            prefWidth="1190" prefHeight="700">
+
+    <stylesheets>
+        <URL value="@/pos/css/pos_content.css" />
+    </stylesheets>
+
+    <SplitPane dividerPositions="0.65" prefWidth="1190" prefHeight="700" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+        <items>
+
+            <!-- Products Section -->
+            <VBox spacing="12" prefWidth="600" styleClass="vbox">
+                <padding>
+                    <Insets top="16.0" right="16.0" bottom="16.0" left="16.0" />
+                </padding>
+                
+                <TextField fx:id="txtSearch" promptText="Search name / SKU / barcode" prefWidth="600.0"/>
+                
+                <TableView fx:id="tblProducts" prefHeight="550.0">
+                    <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                    </columnResizePolicy>
+                    <columns>
+                        <TableColumn fx:id="colPName" minWidth="200.0" prefWidth="300.0" text="Name"/>
+                        <TableColumn fx:id="colPPrice" minWidth="100.0" prefWidth="150.0" text="Price"/>
+                        <TableColumn fx:id="colPStock" minWidth="80.0" prefWidth="100.0" text="Stock"/>
+                    </columns>
+                </TableView>
+                
+                <HBox spacing="10" styleClass="hbox">
+                    <TextField fx:id="txtQty" promptText="Qty" prefWidth="100.0"/>
+                    <Button text="Add to Cart" onAction="#addToCart" prefWidth="150.0"/>
+                </HBox>
+            </VBox>
+
+            <!-- Cart Section -->
+            <VBox spacing="16" prefWidth="560" styleClass="vbox">
+                <padding>
+                    <Insets top="16.0" right="16.0" bottom="16.0" left="16.0" />
+                </padding>
+                
+                <Label text="Shopping Cart" styleClass="section-title">
+                    <font>
+                        <Font name="Segoe UI" size="20.0" />
+                    </font>
+                </Label>
+                
+                <TableView fx:id="tblCart" prefHeight="450.0">
+                    <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                    </columnResizePolicy>
+                    <columns>
+                        <TableColumn fx:id="colCName" minWidth="200.0" prefWidth="250.0" text="Name"/>
+                        <TableColumn fx:id="colCQty" minWidth="50.0" prefWidth="70.0" text="Qty"/>
+                        <TableColumn fx:id="colCPrice" minWidth="80.0" prefWidth="120.0" text="Price"/>
+                        <TableColumn fx:id="colCTotal" minWidth="100.0" prefWidth="140.0" text="Total"/>
+                    </columns>
+                </TableView>
+
+                <VBox spacing="12" styleClass="cart-summary">
+                    <HBox spacing="10" styleClass="hbox">
+                        <Label text="Grand Total:" styleClass="label bold"/>
+                        <Label fx:id="lblGrandTotal" text="₱0.00" styleClass="label total"/>
+                    </HBox>
+                </VBox>
+
+                <HBox spacing="10" styleClass="hbox">
+                    <Button text="Remove Selected" onAction="#removeSelected" prefWidth="140.0"/>
+                    <Button text="Clear Cart" onAction="#clearCart" prefWidth="120.0"/>
+                    <Button text="Checkout" onAction="#checkout" prefWidth="140.0" styleClass="checkout"/>
+                </HBox>
+            </VBox>
+
+        </items>
+    </SplitPane>
+</AnchorPane>

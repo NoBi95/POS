@@ -1,0 +1,72 @@
+/* Register CSS - Midnight Tech Theme */
+
+/* Main container */
+.mainFxmlClass {
+    -fx-background-color: #0f172a;
+}
+
+/* Button Styles */
+#SignupButton {
+    -fx-background-color: linear-gradient(to bottom right, #0284c7, #4f46e5);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+#SignupButton:hover {
+    -fx-background-color: linear-gradient(to bottom right, #0ea5e9, #6366f1);
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.4), 15, 0, 0, 4);
+}
+
+#SignupButton:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Input Fields (Shared Styles) */
+.text-field, .password-field {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #334155;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: #f8fafc;
+    -fx-prompt-text-fill: #64748b;
+    -fx-padding: 0 12 0 12;
+    -fx-cursor: text;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #38bdf8;
+    -fx-effect: dropshadow(gaussian, rgba(56, 189, 248, 0.15), 10, 0, 0, 0);
+}
+
+.text-field:hover, .password-field:hover {
+    -fx-border-color: #475569;
+}
+
+/* Hyperlink Styles */
+.hyperlink {
+    -fx-text-fill: #38bdf8;
+    -fx-font-weight: 700;
+    -fx-font-size: 12.5px;
+    -fx-cursor: hand;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #7dd3fc;
+    -fx-underline: true;
+}
+
+/* Label Styles */
+.label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-weight: 700;
+    -fx-font-size: 12px;
+    -fx-cursor: default;
+}

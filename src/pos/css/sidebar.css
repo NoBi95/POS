@@ -1,0 +1,142 @@
+/* Sidebar CSS - Blue & White - Modern Professional Design */
+
+/* Sidebar Container */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #2563EB 0%, #1D4ED8 55%, #1E40AF 100%);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.22), 14, 0.14, 2, 0);
+}
+
+/* Enhanced Profile Section */
+.profile-avatar {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 28px;
+    -fx-font-weight: 900;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-background-radius: 50%;
+    -fx-padding: 20px;
+
+    -fx-min-width: 70px;
+    -fx-min-height: 70px;
+
+    -fx-alignment: CENTER;
+    -fx-cursor: default;
+
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.12), 10, 0.10, 0, 2);
+}
+
+.profile-name {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+}
+
+.profile-role {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-opacity: 0.95;
+    -fx-cursor: default;
+}
+
+/* Menu Buttons */
+.menu-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-text-fill: #0F172A;
+
+    -fx-font-size: 15px;
+    -fx-font-weight: 800;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+
+    -fx-background-radius: 14px;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 14px;
+
+    -fx-padding: 14px 20px;
+    -fx-alignment: CENTER;
+
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.12), 10, 0.12, 0, 3);
+}
+
+.menu-btn:hover {
+    -fx-background-color: #EFF6FF;
+    -fx-text-fill: #1D4ED8;
+
+    -fx-border-color: rgba(37, 99, 235, 0.40);
+    -fx-border-width: 2px;
+
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.18), 14, 0.14, 0, 4);
+    -fx-translate-x: 5px;
+}
+
+.menu-btn:pressed {
+    -fx-background-color: #DBEAFE;
+    -fx-text-fill: #1E40AF;
+
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.14), 10, 0.14, 0, 3);
+    -fx-translate-x: 2px;
+}
+
+/* Active/Selected Menu Button (if you add the style class at runtime) */
+.menu-btn.active {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1D4ED8;
+
+    -fx-border-color: rgba(255, 255, 255, 0.70);
+    -fx-border-width: 2.5px;
+
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.20), 16, 0.18, 0, 5);
+    -fx-font-weight: 900;
+}
+
+/* Logout Button */
+.logout-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-text-fill: #EF4444;
+
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+
+    -fx-background-radius: 14px;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 14px;
+
+    -fx-padding: 14px 20px;
+    -fx-alignment: CENTER;
+
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.12), 10, 0.12, 0, 3);
+}
+
+.logout-btn:hover {
+    -fx-background-color: #FEF2F2;
+    -fx-text-fill: #DC2626;
+
+    -fx-border-color: rgba(239, 68, 68, 0.45);
+    -fx-border-width: 2px;
+
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.18), 14, 0.14, 0, 4);
+    -fx-translate-x: 5px;
+}
+
+.logout-btn:pressed {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #B91C1C;
+
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.14), 10, 0.14, 0, 3);
+    -fx-translate-x: 2px;
+}
+
+/* Line Separator */
+.separator-line {
+    -fx-stroke: rgba(255, 255, 255, 0.32);
+    -fx-stroke-width: 1px;
+}

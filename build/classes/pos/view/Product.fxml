@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pos.controller.ProductController">
+
+    <stylesheets>
+        <URL value="@/pos/css/product.css" />
+    </stylesheets>
+
+    <children>
+        <!-- Sidebar placeholder -->
+        <AnchorPane fx:id="sidebarContainer" layoutX="0.0" layoutY="0.0" prefWidth="250.0" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0" />
+
+        <!-- Main content area background with Gradient -->
+        <Rectangle arcWidth="5.0" layoutX="250.0" strokeWidth="0.0" styleClass="background-rect" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <fill>
+                <LinearGradient endX="0.0" endY="1.0" startX="0.0" startY="0.0">
+                    <stops>
+                        <Stop color="#FFF5E6" offset="0.0" />
+                        <Stop color="#FFE8CC" offset="0.5" />
+                        <Stop color="#FFD9B3" offset="1.0" />
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Rectangle>
+
+        <!-- Enhanced Top header -->
+        <HBox alignment="CENTER_LEFT" layoutX="250.0" layoutY="5.0" prefHeight="70.0" spacing="6.0" styleClass="header-box" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="5.0">
+            <children>
+                <Label styleClass="header-title" text="Product Management">
+                    <font>
+                        <Font name="Segoe UI Bold" size="28.0" />
+                    </font>
+                </Label>
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="40.0" top="15.0" />
+            </padding>
+        </HBox>
+
+        <!-- Search and Filter Section - Top Priority -->
+        <HBox alignment="CENTER_LEFT" layoutX="280.0" layoutY="85.0" prefHeight="50.0" spacing="15.0" styleClass="search-filter-container" AnchorPane.leftAnchor="280.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="85.0">
+            <children>
+                <TextField fx:id="searchField" prefHeight="40.0" prefWidth="300.0" promptText="Search products..." styleClass="search-field" />
+                <ComboBox fx:id="filterComboBox" prefHeight="36.0" prefWidth="161.0" promptText="Status" styleClass="filter-combo" />
+                <ComboBox fx:id="categoryFilterComboBox" prefHeight="36.0" prefWidth="169.0" promptText="Category" styleClass="filter-combo" />
+            </children>
+            <padding>
+                <Insets bottom="5.0" left="0.0" right="0.0" top="5.0" />
+            </padding>
+        </HBox>
+
+        <!-- Enhanced Button Section - Below Search/Filter -->
+        <HBox alignment="CENTER_LEFT" layoutX="280.0" layoutY="145.0" prefHeight="50.0" spacing="10.0" styleClass="button-container" AnchorPane.leftAnchor="280.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="145.0">
+         <children>
+              <!-- Add Product Button -->
+                 <Button fx:id="addProductButton" mnemonicParsing="false" onAction="#addProductModal" prefHeight="36.0" prefWidth="130.0" text="Add Product">
+              </Button>
+              <!-- Update Product Button -->
+                 <Button fx:id="updateProductButton" mnemonicParsing="false" onAction="#updateProductModal" prefHeight="36.0" prefWidth="130.0" styleClass="update" text="Update Product" />
+                 <!-- Deactivate Product Button -->
+                 <Button fx:id="deactivateProductButton" mnemonicParsing="false" onAction="#deactivateProduct" prefHeight="36.0" prefWidth="160.0" styleClass="delete" text="Deactivate Product" />
+                <Button onAction="#openSupplierManager" prefHeight="36.0" prefWidth="140.0" styleClass="manage-btn" text="Manage Suppliers" />
+                <Button onAction="#openCategoryManager" prefHeight="36.0" prefWidth="140.0" styleClass="manage-btn" text="Manage Categories" />
+                <Button onAction="#openVariantManager" prefHeight="36.0" prefWidth="140.0" styleClass="manage-btn" text="Manage Variants" />
+                <Button onAction="#openModifierManager" prefHeight="36.0" prefWidth="140.0" styleClass="manage-btn" text="Manage Modifiers" />
+                <Button onAction="#openBundleManager" prefHeight="36.0" prefWidth="140.0" styleClass="manage-btn" text="Manage Bundle" />
+         </children>
+         <padding>
+                <Insets bottom="6.0" left="0.0" right="0.0" top="6.0" />
+         </padding>
+      </HBox>
+        
+        <!-- Enhanced Product table -->
+        <TableView fx:id="tableView" layoutX="280.0" layoutY="205.0" styleClass="enhanced-table" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="280.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="205.0">
+            <columns>
+                <TableColumn fx:id="idColumn" maxWidth="55.0" minWidth="35.0" prefWidth="45.0" text="ID" />
+                <TableColumn fx:id="nameColumn" minWidth="90.0" prefWidth="110.0" text="Name" />
+                <TableColumn fx:id="descriptionColumn" minWidth="100.0" prefWidth="140.0" text="Description" />
+                <TableColumn fx:id="categoryColumn" maxWidth="90.0" minWidth="65.0" prefWidth="75.0" text="Category" />
+                <TableColumn fx:id="supplierColumn" maxWidth="90.0" minWidth="65.0" prefWidth="75.0" text="Supplier" />
+                <TableColumn fx:id="skuColumn" maxWidth="110.0" minWidth="70.0" prefWidth="85.0" text="SKU" />
+                <TableColumn fx:id="barcodeColumn" maxWidth="110.0" minWidth="70.0" prefWidth="85.0" text="Barcode" />
+                <TableColumn fx:id="inventoryColumn" maxWidth="115.0" minWidth="75.0" prefWidth="95.0" text="Inventory" />
+                <TableColumn fx:id="initialStockColumn" maxWidth="95.0" minWidth="70.0" prefWidth="80.0" text="Init Stock" />
+                <TableColumn fx:id="currentStockColumn" maxWidth="95.0" minWidth="70.0" prefWidth="80.0" text="Curr Stock" />
+                <TableColumn fx:id="imageColumn" maxWidth="85.0" minWidth="60.0" prefWidth="70.0" text="Image" />
+                <TableColumn fx:id="baseUnitColumn" maxWidth="90.0" minWidth="65.0" prefWidth="75.0" text="Base Unit" />
+                <TableColumn fx:id="priceColumn" maxWidth="85.0" minWidth="55.0" prefWidth="70.0" text="Price" />
+                <TableColumn fx:id="costColumn" maxWidth="85.0" minWidth="55.0" prefWidth="70.0" text="Cost" />
+                <TableColumn fx:id="activeColumn" maxWidth="75.0" minWidth="50.0" prefWidth="60.0" text="Active" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

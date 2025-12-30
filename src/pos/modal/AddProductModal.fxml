@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" minHeight="700.0" minWidth="800.0" prefHeight="750.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pos.CRUD.AddProductController">
+    
+    <stylesheets>
+        <URL value="@/pos/css/addProduct.css" />
+    </stylesheets>
+    
+    <BorderPane AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+        <!-- Header -->
+        <top>
+            <VBox alignment="CENTER" maxWidth="Infinity" spacing="8" style="-fx-padding: 18 20;" styleClass="header-box">
+                <Label fx:id="headerLabel" styleClass="header-label" text="Add New Product">
+                    <font>
+                        <Font name="Segoe UI Bold" size="22.0" />
+                    </font>
+                </Label>
+            </VBox>
+        </top>
+
+        <!-- Scrollable content -->
+        <center>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background-color:transparent;" vbarPolicy="AS_NEEDED">
+                <content>
+                    <VBox maxWidth="Infinity" spacing="16" style="-fx-padding: 20 24;">
+
+                        <!-- FORM -->
+                        <GridPane hgap="16" maxWidth="Infinity" vgap="10">
+                            <columnConstraints>
+                                <ColumnConstraints minWidth="110" prefWidth="130" />
+                                <ColumnConstraints hgrow="ALWAYS" maxWidth="400" minWidth="180" />
+                                <ColumnConstraints minWidth="110" prefWidth="130" />
+                                <ColumnConstraints hgrow="ALWAYS" maxWidth="400" minWidth="180" />
+                            </columnConstraints>
+
+                            <!-- Row 0: Name (full width) -->
+                            <Label text="Name:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                            <TextField fx:id="txtName" promptText="Product Name" GridPane.columnIndex="1" GridPane.columnSpan="3" GridPane.rowIndex="0" />
+
+                            <!-- Row 1: Description (full width) -->
+                            <Label text="Description:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                            <TextArea fx:id="txtDescription" prefRowCount="3" promptText="Product Description" GridPane.columnIndex="1" GridPane.columnSpan="3" GridPane.rowIndex="1" />
+
+                            <!-- Row 2: Category and Supplier (side by side) -->
+                            <Label text="Category:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                            <ComboBox fx:id="cmbCategory" prefHeight="26.0" prefWidth="306.0" promptText="Select Category" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                            <Label text="Supplier:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                            <ComboBox fx:id="cmbSupplier" prefHeight="26.0" prefWidth="219.0" promptText="Select Supplier" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+
+                            <!-- Row 3: SKU and Barcode (side by side) -->
+                            <Label text="SKU:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                            <TextField fx:id="txtSKU" promptText="SKU" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                            <Label text="Barcode:" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+                            <TextField fx:id="txtBarcode" promptText="Barcode" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+
+                            <!-- Row 4: Inventory Tracking and Base Unit (side by side) -->
+                            <Label text="Inventory Tracking:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                            <ComboBox fx:id="cmbInventoryTracking" prefHeight="26.0" prefWidth="302.0" promptText="Select Track" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                            <Label text="Base Unit:" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+                            <TextField fx:id="txtBaseUnit" promptText="e.g. piece, box" GridPane.columnIndex="3" GridPane.rowIndex="4" />
+
+                            <!-- Row 5: Price and Discount (side by side) -->
+                            <Label text="Price:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                            <TextField fx:id="txtPrice" promptText="0.00" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                            <Label text="Discount (%):" GridPane.columnIndex="2" GridPane.rowIndex="5" />
+                            <TextField fx:id="txtDiscount" promptText="0.00" GridPane.columnIndex="3" GridPane.rowIndex="5" />
+
+                            <!-- Row 6: Cost and Initial Stock (side by side) -->
+                            <Label text="Cost:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                            <TextField fx:id="txtCost" promptText="0.00" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+                            <Label text="Initial Stock:" GridPane.columnIndex="2" GridPane.rowIndex="6" />
+                            <TextField fx:id="txtInitialStock" promptText="0" GridPane.columnIndex="3" GridPane.rowIndex="6" />
+
+                            <!-- Row 7: Reorder Level and Product Type (side by side) -->
+                            <Label text="Reorder Level:" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+                            <TextField fx:id="txtReorderLevel" promptText="0" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+                            <Label text="Product Type:" GridPane.columnIndex="2" GridPane.rowIndex="7" />
+                            <ComboBox fx:id="cmbProductType" prefHeight="26.0" prefWidth="220.0" promptText="Select Product Type" GridPane.columnIndex="3" GridPane.rowIndex="7" />
+
+                            <!-- Row 8: Image (full width) -->
+                            <Label text="Image:" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+                            <HBox alignment="CENTER_LEFT" spacing="10" GridPane.columnIndex="1" GridPane.columnSpan="3" GridPane.rowIndex="8">
+                                <Button fx:id="btnUploadImage" onAction="#handleUploadImage" text="Upload Image" />
+                                <Label fx:id="lblImageName" text="No file selected" />
+                            </HBox>
+                     <rowConstraints>
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                     </rowConstraints>
+
+                        </GridPane>
+
+                        <Separator />
+
+                        <!-- VARIANTS -->
+                        <VBox spacing="10">
+                            <Label style="-fx-font-weight: bold;" text="Variants (variable products only)" />
+
+                            <TableView fx:id="variantTable" maxWidth="Infinity" prefHeight="160">
+                                <columns>
+                                    <TableColumn fx:id="vNameCol" minWidth="100" prefWidth="120" text="Name" />
+                                    <TableColumn fx:id="vSkuCol" minWidth="70" prefWidth="85" text="SKU" />
+                                    <TableColumn fx:id="vBarcodeCol" minWidth="70" prefWidth="85" text="Barcode" />
+                                    <TableColumn fx:id="vPriceCol" minWidth="60" prefWidth="75" text="Price" />
+                                    <TableColumn fx:id="vCostCol" minWidth="60" prefWidth="75" text="Cost" />
+                                    <TableColumn fx:id="vStockCol" minWidth="55" prefWidth="65" text="Stock" />
+                                    <TableColumn fx:id="vActiveCol" minWidth="50" prefWidth="60" text="Active" />
+                                </columns>
+                            </TableView>
+
+                            <GridPane hgap="6" maxWidth="Infinity" vgap="10">
+                                <columnConstraints>
+                                    <ColumnConstraints hgrow="ALWAYS" minWidth="90" percentWidth="18" />
+                                    <ColumnConstraints minWidth="65" percentWidth="11" />
+                                    <ColumnConstraints minWidth="65" percentWidth="11" />
+                                    <ColumnConstraints minWidth="55" percentWidth="11" />
+                                    <ColumnConstraints minWidth="55" percentWidth="11" />
+                                    <ColumnConstraints minWidth="45" percentWidth="9" />
+                                    <ColumnConstraints maxWidth="200" minWidth="180" percentWidth="29" />
+                                </columnConstraints>
+
+                                <TextField fx:id="vTxtName" promptText="Variant name" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                                <TextField fx:id="vTxtSku" promptText="SKU" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                                <TextField fx:id="vTxtBarcode" promptText="Barcode" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                                <TextField fx:id="vTxtPrice" promptText="Price" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+                                <TextField fx:id="vTxtCost" promptText="Cost" GridPane.columnIndex="4" GridPane.rowIndex="0" />
+                                <TextField fx:id="vTxtStock" promptText="Stock" GridPane.columnIndex="5" GridPane.rowIndex="0" />
+
+                                <HBox alignment="CENTER_LEFT" maxWidth="Infinity" spacing="6" GridPane.columnIndex="6" GridPane.rowIndex="0">
+                                    <CheckBox fx:id="vChkActive" selected="true" text="Active" />
+                                    <Button fx:id="btnAddVariant" minWidth="65.0" onAction="#addVariantRow" prefHeight="35.0" prefWidth="70.0" text="Add" />
+                                    <Button fx:id="btnRemoveVariant" minWidth="75.0" onAction="#removeVariantRow" prefHeight="35.0" prefWidth="80.0" text="Remove" />
+                                </HBox>
+                        <rowConstraints>
+                           <RowConstraints />
+                        </rowConstraints>
+                            </GridPane>
+                        </VBox>
+
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </center>
+
+        <!-- Footer (fixed submit button) -->
+        <bottom>
+            <HBox alignment="CENTER" style="-fx-padding: 18 20;" styleClass="bottom-pane">
+                <Button fx:id="btnSubmit" onAction="#handleProductSubmit" prefHeight="40" prefWidth="200" styleClass="submit-button" text="Submit" />
+            </HBox>
+        </bottom>
+
+    </BorderPane>
+</AnchorPane>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" minWidth="1440.0" minHeight="800.0"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pos.controller.DashboardController">
+
+    <stylesheets>
+        <URL value="@/pos/css/dashboard.css" />
+    </stylesheets>
+
+    <children>
+        <AnchorPane fx:id="sidebarContainer" layoutX="0.0" layoutY="0.0"
+                    AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                    prefWidth="250.0" />
+
+        <!-- Main background with Gradient (BLUE/WHITE) -->
+        <Rectangle arcWidth="5.0" layoutX="250.0" layoutY="71.0" strokeWidth="0.0"
+                   AnchorPane.topAnchor="71.0" AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0"
+                   styleClass="background-rect">
+            <fill>
+                <LinearGradient startX="0.0" startY="0.0" endX="0.0" endY="1.0">
+                    <stops>
+                        <Stop color="#F3F8FF" offset="0.0"/>
+                        <Stop color="#EFF6FF" offset="0.5"/>
+                        <Stop color="#EAF2FF" offset="1.0"/>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Rectangle>
+
+        <!-- Header -->
+        <HBox alignment="CENTER_LEFT" layoutX="250.0" layoutY="5.0"
+              prefHeight="70.0"
+              AnchorPane.topAnchor="5.0" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0"
+              spacing="6.0" styleClass="header-box">
+            <children>
+                <Label text="Welcome," styleClass="header-label">
+                    <font>
+                        <Font name="Segoe UI" size="24.0" />
+                    </font>
+                </Label>
+                <Label fx:id="adminName" text="Admin Name" styleClass="header-name">
+                    <font>
+                        <Font name="Segoe UI" size="24.0" />
+                    </font>
+                </Label>
+                <Label fx:id="roleText" text="(Role)" styleClass="header-role">
+                    <font>
+                        <Font name="Segoe UI" size="24.0" />
+                    </font>
+                </Label>
+            </children>
+            <padding>
+                <Insets left="30.0" />
+            </padding>
+        </HBox>
+
+        <!-- Content Area -->
+        <AnchorPane fx:id="contentArea" layoutX="250.0" layoutY="80.0"
+                    AnchorPane.topAnchor="80.0" AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0"
+                    styleClass="content-area">
+            <children>
+
+                <!-- Stats -->
+                <HBox fx:id="statsContainer" alignment="CENTER"
+                      layoutX="20.0" layoutY="20.0"
+                      prefHeight="150.0" prefWidth="1150.0"
+                      spacing="20.0">
+                    <children>
+
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="200.0"
+                              styleClass="stat-card card-sales">
+                            <children>
+                                <Rectangle width="200.0" height="4.0" fill="#2563EB" arcWidth="2.0" arcHeight="2.0" />
+                                <Label text="Today's Sales" styleClass="stat-label">
+                                    <font><Font name="Segoe UI" size="13.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTodaySales" text="₱0.00" styleClass="stat-value">
+                                    <font><Font name="Segoe UI Bold" size="32.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTodayTransactions" text="0 transactions" styleClass="stat-sub">
+                                    <font><Font name="Segoe UI" size="12.0" /></font>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" top="16.0" right="20.0" bottom="20.0" />
+                            </padding>
+                        </VBox>
+
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="200.0"
+                              styleClass="stat-card card-revenue">
+                            <children>
+                                <Rectangle width="200.0" height="4.0" fill="#1D4ED8" arcWidth="2.0" arcHeight="2.0" />
+                                <Label text="Total Revenue" styleClass="stat-label">
+                                    <font><Font name="Segoe UI" size="13.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTotalRevenue" text="₱0.00" styleClass="stat-value">
+                                    <font><Font name="Segoe UI Bold" size="32.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTotalTransactions" text="0 total transactions" styleClass="stat-sub">
+                                    <font><Font name="Segoe UI" size="12.0" /></font>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" top="16.0" right="20.0" bottom="20.0" />
+                            </padding>
+                        </VBox>
+
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="200.0"
+                              styleClass="stat-card card-products">
+                            <children>
+                                <Rectangle width="200.0" height="4.0" fill="#3B82F6" arcWidth="2.0" arcHeight="2.0" />
+                                <Label text="Total Products" styleClass="stat-label">
+                                    <font><Font name="Segoe UI" size="13.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTotalProducts" text="0" styleClass="stat-value">
+                                    <font><Font name="Segoe UI Bold" size="32.0" /></font>
+                                </Label>
+                                <Label fx:id="lblActiveProducts" text="0 active" styleClass="stat-sub">
+                                    <font><Font name="Segoe UI" size="12.0" /></font>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" top="16.0" right="20.0" bottom="20.0" />
+                            </padding>
+                        </VBox>
+
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="200.0"
+                              styleClass="stat-card card-alert">
+                            <children>
+                                <Rectangle width="200.0" height="4.0" fill="#EF4444" arcWidth="2.0" arcHeight="2.0" />
+                                <Label text="Low Stock Items" styleClass="stat-label">
+                                    <font><Font name="Segoe UI" size="13.0" /></font>
+                                </Label>
+                                <Label fx:id="lblLowStock" text="0" styleClass="stat-value">
+                                    <font><Font name="Segoe UI Bold" size="32.0" /></font>
+                                </Label>
+                                <Label text="Need reorder" styleClass="stat-sub">
+                                    <font><Font name="Segoe UI" size="12.0" /></font>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" top="16.0" right="20.0" bottom="20.0" />
+                            </padding>
+                        </VBox>
+
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="200.0"
+                              styleClass="stat-card card-categories">
+                            <children>
+                                <Rectangle width="200.0" height="4.0" fill="#0F172A" arcWidth="2.0" arcHeight="2.0" />
+                                <Label text="Categories" styleClass="stat-label">
+                                    <font><Font name="Segoe UI" size="13.0" /></font>
+                                </Label>
+                                <Label fx:id="lblTotalCategories" text="0" styleClass="stat-value">
+                                    <font><Font name="Segoe UI Bold" size="32.0" /></font>
+                                </Label>
+                                <Label text="Product categories" styleClass="stat-sub">
+                                    <font><Font name="Segoe UI" size="12.0" /></font>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" top="16.0" right="20.0" bottom="20.0" />
+                            </padding>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- Recent Transactions -->
+                <VBox alignment="TOP_LEFT" layoutX="20.0" layoutY="190.0"
+                      AnchorPane.topAnchor="190.0" AnchorPane.bottomAnchor="20.0"
+                      AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0"
+                      spacing="10.0">
+                    <children>
+                        <Label text="Recent Transactions" styleClass="section-title">
+                            <font>
+                                <Font name="Segoe UI Bold" size="20.0" />
+                            </font>
+                        </Label>
+
+                        <TableView fx:id="tblRecentTransactions" VBox.vgrow="ALWAYS" prefWidth="1150.0">
+                            <columns>
+                                <TableColumn fx:id="colReceiptNo" prefWidth="200.0" text="Receipt No" />
+                                <TableColumn fx:id="colProductName" prefWidth="400.0" text="Product" />
+                                <TableColumn fx:id="colQuantity" prefWidth="150.0" text="Qty" />
+                                <TableColumn fx:id="colTotal" prefWidth="200.0" text="Total" />
+                                <TableColumn fx:id="colDate" prefWidth="300.0" text="Date" />
+                            </columns>
+                        </TableView>
+                    </children>
+                    <padding>
+                        <Insets left="0.0" right="0.0" />
+                    </padding>
+                </VBox>
+
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

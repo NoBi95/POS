@@ -1,0 +1,54 @@
+/* POS CSS - Sari-sari Store Color Palette */
+
+/* Root and Main Container */
+.root {
+    -fx-background-color: #FFF5E6;
+}
+
+/* Header Styles */
+.header-box {
+    -fx-background-color: linear-gradient(to right, #FF6B6B, #FF5252);
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.20), 8, 0, 0, 2);
+    -fx-border-color: transparent;
+    -fx-padding: 0 30px;
+}
+
+.header-title {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.header-separator {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.header-name {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.header-role {
+    -fx-text-fill: #2C3E50;
+    -fx-font-size: 24px;
+    -fx-font-weight: 400;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Content Area */
+.content-area {
+    -fx-background-color: #FFF5E6;
+    -fx-background-radius: 0;
+}
+
+/* Background Rectangle */
+.background-rect {
+    -fx-fill: #FFF5E6;
+    -fx-stroke: transparent;
+}

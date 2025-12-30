@@ -1,0 +1,216 @@
+/* =========================================================
+   Bundle Management CSS – Light Blue & White Theme
+========================================================= */
+
+/* Root Container */
+.root {
+    -fx-background-color: #F5F9FF; /* very light blue */
+}
+
+/* =========================
+   Title Label
+========================= */
+.title-label {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 0 0 8 0;
+}
+
+/* =========================
+   Form Labels
+========================= */
+.label {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* =========================
+   Text Fields
+========================= */
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CFE3FF;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-text-fill: #1F2937;
+    -fx-prompt-text-fill: #9CA3AF;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-pref-height: 38px;
+}
+
+.text-field:hover {
+    -fx-border-color: #A7C7F9;
+}
+
+.text-field:focused {
+    -fx-border-color: #4A90E2;
+    -fx-effect: dropshadow(gaussian, rgba(74,144,226,0.25), 6, 0, 0, 2);
+}
+
+/* =========================
+   ComboBox
+========================= */
+.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CFE3FF;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-text-fill: #1F2937;
+    -fx-padding: 0 14px;
+    -fx-font-size: 13px;
+}
+
+.combo-box:hover {
+    -fx-border-color: #A7C7F9;
+}
+
+.combo-box:focused {
+    -fx-border-color: #4A90E2;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1F2937;
+    -fx-padding: 8px 14px;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #EEF4FF;
+}
+
+.combo-box .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CFE3FF;
+    -fx-border-radius: 8px;
+}
+
+/* =========================
+   Buttons (Primary)
+========================= */
+.button {
+    -fx-background-color: #4A90E2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-min-width: 100px;
+}
+
+.button:hover {
+    -fx-background-color: #357ABD;
+}
+
+.button:pressed {
+    -fx-background-color: #2F6FB3;
+}
+
+/* =========================
+   Update Button
+========================= */
+.button.update {
+    -fx-background-color: #6CB2FF;
+}
+
+.button.update:hover {
+    -fx-background-color: #4FA3F7;
+}
+
+.button.update:pressed {
+    -fx-background-color: #3A8DDD;
+}
+
+/* =========================
+   Delete Button
+========================= */
+.button.delete {
+    -fx-background-color: #E5533D;
+}
+
+.button.delete:hover {
+    -fx-background-color: #CC4430;
+}
+
+.button.delete:pressed {
+    -fx-background-color: #B33624;
+}
+
+/* =========================
+   Table View
+========================= */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CFE3FF;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #EAF2FF;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1F2937;
+    -fx-font-weight: 700;
+    -fx-font-size: 12px;
+    -fx-padding: 10px;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 12px;
+    -fx-padding: 8px;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F9FBFF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #DCEAFF;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #EEF4FF;
+}
+
+/* =========================
+   Scroll Bars
+========================= */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #E5ECF6;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #A7C7F9;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #4A90E2;
+}

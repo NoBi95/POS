@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pos.controller.ProductOptionsDialogController">
+    <stylesheets>
+        <URL value="@/pos/css/productoptions.css" />
+    </stylesheets>
+
+    <VBox spacing="20" styleClass="dialog-container" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+        <padding>
+            <Insets top="25.0" right="25.0" bottom="25.0" left="25.0" />
+        </padding>
+
+        <!-- Header -->
+        <Label text="Select Product Options" styleClass="dialog-title" />
+        <Label fx:id="lblProductName" text="Product Name" styleClass="product-name" />
+
+        <!-- Quantity -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Quantity:" styleClass="field-label" />
+            <TextField fx:id="txtQuantity" text="1" prefWidth="100.0" />
+        </HBox>
+
+        <!-- Variant -->
+        <HBox spacing="10" alignment="CENTER_LEFT" fx:id="variantContainer" visible="false" managed="false">
+            <Label text="Variant:" styleClass="field-label" />
+            <ComboBox fx:id="cmbVariant" prefWidth="300.0" promptText="Select variant" />
+        </HBox>
+
+        <!-- Bundle -->
+        <HBox spacing="10" alignment="CENTER_LEFT" fx:id="bundleContainer" visible="false" managed="false">
+            <Label text="Bundle:" styleClass="field-label" />
+            <ComboBox fx:id="cmbBundle" prefWidth="300.0" promptText="Select bundle (optional)" />
+        </HBox>
+
+        <!-- Modifiers Section -->
+        <VBox fx:id="modifiersContainer" spacing="15" visible="false" managed="false">
+            <Label text="Modifiers" styleClass="section-label" />
+            <VBox fx:id="modifiersContent" spacing="10" />
+        </VBox>
+
+        <!-- Buttons -->
+        <HBox spacing="10" alignment="CENTER_RIGHT" styleClass="button-container">
+            <Button text="Cancel" onAction="#handleCancel" styleClass="btn-cancel" />
+            <Button text="OK" onAction="#handleOK" styleClass="btn-ok" />
+        </HBox>
+    </VBox>
+</AnchorPane>
+

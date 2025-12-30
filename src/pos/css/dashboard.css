@@ -1,0 +1,336 @@
+/* Dashboard CSS - Blue & White - Modern Professional Design */
+
+/* Root and Main Container */
+.root {
+    -fx-background-color: #F3F8FF;
+}
+
+/* Header */
+.header-box {
+    -fx-background-color: linear-gradient(to right, #2563EB 0%, #1D4ED8 50%, #2563EB 100%);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 16, 0.12, 0, 5);
+    -fx-border-color: rgba(255,255,255,0.18);
+    -fx-border-width: 0 0 2px 0;
+}
+
+.header-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 26px;
+    -fx-font-weight: 700;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+}
+
+.header-name {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 28px;
+    -fx-font-weight: 900;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.18), 3, 0, 0, 1);
+}
+
+.header-role {
+    -fx-text-fill: rgba(255,255,255,0.78);
+    -fx-font-size: 24px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+}
+
+/* Content Area */
+.content-area {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+}
+
+/* Statistics Cards */
+.stat-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 20, 0.14, 0, 6);
+    -fx-border-color: rgba(37, 99, 235, 0.16);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 18px;
+    -fx-cursor: default;
+}
+
+.stat-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.20), 28, 0.16, 0, 10);
+    -fx-translate-y: -4px;
+    -fx-border-color: rgba(37, 99, 235, 0.45);
+    -fx-border-width: 2px;
+    -fx-background-color: #F8FAFF;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Card-specific accent borders (kept but made blue family) */
+.card-sales {
+    -fx-border-color: rgba(37, 99, 235, 0.40);
+}
+.card-revenue {
+    -fx-border-color: rgba(29, 78, 216, 0.40);
+}
+.card-products {
+    -fx-border-color: rgba(59, 130, 246, 0.40);
+}
+.card-alert {
+    -fx-border-color: rgba(239, 68, 68, 0.55);
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 20, 0.14, 0, 6);
+}
+.card-alert:hover {
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.22), 28, 0.16, 0, 10);
+    -fx-translate-y: -4px;
+    -fx-border-color: rgba(239, 68, 68, 0.70);
+    -fx-border-width: 2px;
+    -fx-background-color: #FEF2F2;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+.card-categories {
+    -fx-border-color: rgba(15, 23, 42, 0.22);
+}
+
+/* Stat text */
+.stat-label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 800;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+    -fx-padding: 4px 0 2px 0;
+}
+
+.stat-value {
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: 950;
+    -fx-font-size: 34px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 10px 0px 6px 0px;
+    -fx-cursor: default;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.12), 2, 0, 0, 1);
+}
+
+.stat-value.alert {
+    -fx-text-fill: #EF4444;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.22), 3, 0, 0, 1);
+}
+
+.stat-sub {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+    -fx-padding: 2px 0 0 0;
+}
+
+/* Section Titles */
+.section-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 950;
+    -fx-text-fill: #0F172A;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 0 0 14 0;
+    -fx-cursor: default;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.10), 2, 0, 0, 1);
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* =========================
+   TABLE Styles (CENTERED)
+========================= */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: rgba(37, 99, 235, 0.18);
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 16, 0.14, 0, 6);
+    -fx-cursor: default;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #EFF6FF 0%, #DBEAFE 100%);
+    -fx-background-radius: 14px 14px 0 0;
+    -fx-border-width: 0 0 2px 0;
+    -fx-border-style: solid;
+    -fx-border-color: rgba(37, 99, 235, 0.18);
+}
+
+/* ✅ Center header container */
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 14px 10px;
+    -fx-cursor: default;
+
+    -fx-alignment: CENTER;
+}
+
+/* ✅ Center header label text */
+.table-view .column-header .label {
+    -fx-text-fill: #1D4ED8;
+    -fx-font-weight: 900;
+    -fx-font-size: 13.5px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+/* Row styling */
+.table-view .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+    -fx-cursor: default;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #F8FAFF;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #EFF6FF;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.10), 8, 0.12, 0, 2);
+    -fx-cursor: default;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: linear-gradient(to right, #2563EB 0%, #1D4ED8 100%);
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: default;
+}
+
+.table-view .table-row-cell:selected .text {
+    -fx-fill: #FFFFFF;
+}
+
+/* ✅ Center all row values */
+.table-view .table-cell {
+    -fx-border-color: transparent;
+    -fx-padding: 14px 10px;
+    -fx-text-fill: #334155;
+    -fx-font-size: 13.5px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-cursor: default;
+
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+.table-view .table-cell:selected {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Ensure selected row cells remain centered */
+.table-view .table-row-cell:selected .table-cell {
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+/* Scrollbar */
+.table-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0 12px 12px 0;
+    -fx-pref-width: 12px;
+}
+
+.table-view .scroll-bar:vertical .track {
+    -fx-background-color: #E2E8F0;
+    -fx-background-radius: 0 12px 12px 0;
+}
+
+.table-view .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(37, 99, 235, 0.30);
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.table-view .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.55);
+}
+
+.table-view .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 12px;
+}
+
+.table-view .scroll-bar:horizontal .track {
+    -fx-background-color: #E2E8F0;
+}
+
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(37, 99, 235, 0.30);
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.table-view .scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.55);
+}
+
+/* Chart Container (if you use later) */
+.chart-container {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-border-color: rgba(37, 99, 235, 0.18);
+    -fx-border-width: 2px;
+    -fx-border-radius: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 16, 0.14, 0, 6);
+    -fx-padding: 20px;
+}
+
+.chart-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: 950;
+    -fx-text-fill: #0F172A;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 0 0 10 0;
+}
+
+/* Sales Chart (kept, just blue line) */
+.sales-chart {
+    -fx-background-color: transparent;
+    -fx-legend-visible: false;
+}
+
+.sales-chart .chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.sales-chart .chart-series-line {
+    -fx-stroke: #2563EB;
+    -fx-stroke-width: 3px;
+}
+
+.sales-chart .chart-line-symbol {
+    -fx-background-color: #2563EB, white;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.sales-chart .axis {
+    -fx-tick-label-fill: #475569;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+
+.sales-chart .axis-label {
+    -fx-text-fill: #0F172A;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+}
+
+/* Background Rectangle */
+.background-rect {
+    -fx-stroke: transparent;
+}
+
+/* Cursor helpers */
+.button { -fx-cursor: hand; }
+.label { -fx-cursor: default; }
+VBox:hover { -fx-cursor: default; }
+.text { -fx-cursor: default; }
